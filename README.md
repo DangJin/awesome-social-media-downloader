@@ -16,7 +16,9 @@ A curated list of social media downloaders and related media tools.
 
 ## 赞助项目
 
-**[BurgerCompress](https://burgercompress.visionular.net)** 是本仓库的赞助项目。感谢支持！
+[![BurgerCompress 汉堡压缩｜赞助项目，访问官网](assets/covers/burgercompress-sponsor.svg)](https://burgercompress.visionular.net)
+
+**[BurgerCompress（汉堡压缩）](https://burgercompress.visionular.net)** · 图片与视频压缩工具。本仓库的赞助项目，感谢支持！
 
 ## 目录
 
