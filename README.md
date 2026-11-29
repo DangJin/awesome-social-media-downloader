@@ -20,6 +20,8 @@ A curated list of social media downloaders and related media tools.
 
 **[BurgerCompress（汉堡压缩）](https://burgercompress.visionular.net/?utm_source=github&utm_medium=referral&utm_campaign=dangjin_awesome_social_media_downloader&utm_content=text_link)** · 图片与视频压缩工具。本仓库的赞助项目，感谢支持！
 
+**赞助合作 / Sponsorship inquiries**：如果你在做视频、音频、字幕或创作者工具，欢迎通过 [X @JinsFavorites](https://twitter.com/JinsFavorites) 联系维护者，并附上产品官网和一句用途说明。赞助展示会明确标注，普通工具收录仍按下方贡献标准审核。
+
 ## 目录
 
 - [下载工具](#下载工具)
