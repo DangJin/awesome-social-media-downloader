@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
   <title id="title">Stories Download</title>
-  <desc id="desc">Instagram Story downloader — save public Reels and posts in HD</desc>
+  <desc id="desc">Look up eligible public Instagram Stories and Highlights</desc>
   <rect width="1280" height="640" fill="#ffffff"/>
   <rect x="1" y="1" width="1278" height="638" rx="24" fill="none" stroke="#e2e8f0" stroke-width="2"/>
   <rect x="56" y="56" width="112" height="112" rx="28" fill="#c45c26"/>
@@ -10,7 +10,7 @@
   <g font-family="Arial, Helvetica, sans-serif">
     <text x="56" y="262" fill="#0f172a" font-size="72" font-weight="700">Stories Download</text>
     <text x="58" y="328" fill="#c45c26" font-size="34" font-weight="600">Instagram Story downloader</text>
-    <text x="58" y="396" fill="#475569" font-size="30">Save public Reels and posts in HD, no login or watermark</text>
+    <text x="58" y="396" fill="#475569" font-size="30">Eligible public Stories and Highlights, no Instagram login</text>
     <path d="M58 477h1164" stroke="#e2e8f0" stroke-width="2"/>
     <text x="58" y="548" fill="#64748b" font-size="28">storiesdownload.com</text>
     <path d="M1168 524h32v32m-32 0 32-32" fill="none" stroke="#c45c26" stroke-width="4"/>
