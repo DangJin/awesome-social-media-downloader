@@ -14,6 +14,10 @@ A curated list of social media downloaders and related media tools.
 
 本仓库是工具索引。安装方法、支持平台与使用限制请查阅各工具的官方文档。
 
+## 赞助项目
+
+**[BurgerCompress](https://burgercompress.visionular.net)** 是本仓库的赞助项目。感谢支持！
+
 ## 目录
 
 - [下载工具](#下载工具)
