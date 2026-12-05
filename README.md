@@ -56,7 +56,7 @@ A curated list of social media downloaders and related media tools.
 | [![PullVid 封面](assets/covers/pullvid.svg)](https://pullvid.com)<br>**[PullVid](https://pullvid.com)**<br>YouTube、TikTok、Instagram、X、Facebook 等<br>公开链接在线下载与格式转换。免注册免费档最高 1080p（视来源而定），有每日用量上限。2K / 4K 需 Premium。 | [![curl-x 封面](assets/covers/curl-x.svg)](https://www.curl-x.com)<br>**[curl-x](https://www.curl-x.com)**<br>X、Instagram、TikTok、Facebook 等<br>支持网页入口和终端 `curl`。 |
 | :---: | :---: |
 | [![VideoSaver 封面](assets/covers/videosaver.svg)](https://www.free-videodownload.com)<br>**[VideoSaver](https://www.free-videodownload.com)**<br>TikTok、Instagram、X、Facebook 等<br>通过公开链接下载，提供按平台划分的入口。 | [![SaveReelsApp 封面](assets/covers/savereelsapp.svg)](https://savereelsapp.com/)<br>**[SaveReelsApp](https://savereelsapp.com/)**<br>Instagram<br>通过公开链接下载 Reels 与视频帖（MP4），无需登录，可安装为 PWA。 |
-| [![Stories Download 封面](assets/covers/stories-download.svg)](https://storiesdownload.com/)<br>**[Stories Download](https://storiesdownload.com/)**<br>Instagram<br>支持部分公开 Instagram Story 和 Highlights，无需 Instagram 登录。Story、Highlights 与头像共用每日 20 次免费成功查询额度。不限量查询需 US$4/月，并需注册 Stories Download 账号。不支持私密、密友或过期内容。 | |
+| [![Stories Download 封面](assets/covers/stories-download.svg)](https://storiesdownload.com/)<br>**[Stories Download](https://storiesdownload.com/)**<br>Instagram<br>支持部分公开 Instagram Story 和 Highlights，无需 Instagram 登录。Story、Highlights 与头像共用每日 20 次免费成功查询额度。不限量查询需 US$4/月，并需注册 Stories Download 账号。不支持私密、密友或过期内容。 | [![FreeSocialAPI Tools 封面](assets/covers/xapi-tools.svg)](https://xapi.tools)<br>**[FreeSocialAPI Tools](https://xapi.tools)**<br>微信视频号、抖音、快手、X<br>粘贴公开分享链接即可预览并保存视频，抖音、快手保存的是不带 App 水印的版本（原画面内的标志会保留）；X 可查看并保存账号公开的图片、视频与 GIF。无需安装，不登录每日可查询 5 次，Google 登录后 25 次。仅支持公开内容。 |
 
 ## Telegram 机器人
 
