@@ -13,69 +13,86 @@
 
 **[BurgerCompress（汉堡压缩）](https://burgercompress.visionular.net/?utm_source=github&utm_medium=referral&utm_campaign=dangjin_awesome_social_media_downloader&utm_content=text_link)** · 图片与视频压缩工具。本仓库的赞助项目，感谢支持！
 
+[赞助合作：联系 @JinsFavorites](https://twitter.com/JinsFavorites)
+
 ## 下载工具
 
-- **[lux](https://github.com/iawia002/lux)**
-- **[gopeed](https://github.com/GopeedLab/gopeed)**
-- **[N_m3u8DL-CLI](https://github.com/nilaoda/N_m3u8DL-CLI)**
-- **[cobalt](https://github.com/imputnet/cobalt)**
-- **[Bili23-Downloader](https://github.com/ScottSloan/Bili23-Downloader)**
-- **[YoutubeDownloader](https://github.com/Tyrrrz/YoutubeDownloader)**
-- **[wechatVideoDownload](https://github.com/qiye45/wechatVideoDownload)**
-- **[Arroxy](https://github.com/antonio-orionus/Arroxy)**
-- **[PowerToysRun-VideoDownloader](https://github.com/ruslanlap/PowerToysRun-VideoDownloader)**
-- **[Prism](https://github.com/FortoGraphy/prism-download-manager)**
+| 工具 | 类型 / 平台 | 用途与限制 |
+| --- | --- | --- |
+| [lux](https://github.com/iawia002/lux) | 命令行 / Go 库 | 解析并下载多平台视频。 |
+| [gopeed](https://github.com/GopeedLab/gopeed) | 跨平台下载器 | 支持 HTTP、BT、磁力链接、HLS 等协议。 |
+| [N_m3u8DL-CLI](https://github.com/nilaoda/N_m3u8DL-CLI) | 命令行 | 下载 M3U8/HLS 和 DASH 流，支持多线程。 |
+| [cobalt](https://github.com/imputnet/cobalt) | 网页 / 可自托管 | 通过链接保存公开音视频。 |
+| [Bili23-Downloader](https://github.com/ScottSloan/Bili23-Downloader) | 桌面 / Bilibili | 下载视频，可分离音视频、获取弹幕及元数据。 |
+| [YoutubeDownloader](https://github.com/Tyrrrz/YoutubeDownloader) | 桌面 / YouTube | 下载单个视频和播放列表。 |
+| [wechatVideoDownload](https://github.com/qiye45/wechatVideoDownload) | 微信视频号 | 下载视频、图片及直播回放，支持直播。 |
+| [Arroxy](https://github.com/antonio-orionus/Arroxy) | Windows、macOS、Linux | 下载 YouTube 等平台的视频、播放列表和字幕。 |
+| [PowerToysRun-VideoDownloader](https://github.com/ruslanlap/PowerToysRun-VideoDownloader) | Windows / PowerToys Run | 从 PowerToys Run 下载视频，主要面向 YouTube。 |
+| [Prism](https://github.com/FortoGraphy/prism-download-manager) | Windows、macOS、Linux | 免费开源下载管理器，支持浏览器集成、视频和 MP3 下载。 |
+| [Douzy](https://github.com/0X-42/douzy/releases) | Windows、macOS | 支持抖音、TikTok、YouTube、Telegram、X。单链接免费，批量和队列需付费；安装包未签名。 |
+
+## 媒体辅助工具
+
+| 工具 | 类型 / 平台 | 用途与限制 |
+| --- | --- | --- |
+| [video-analyse](https://github.com/ta867070117/video-analyse) | 多平台短视频解析 API | 项目文档列出抖音、快手、小红书等来源。 |
+| [small-video-record](https://github.com/mabeijianxi/small-video-record) | Android / FFmpeg | 短视频录制与压缩的开发库。 |
+| [bagaoji](https://github.com/hope0719/bagaoji) | 命令行 / 多平台 | 从视频链接获取文案或原片；无需 API Key。 |
+| [SubtitleMedic](https://www.subtitlemedic.com/) | 网页 / SRT、VTT 等 | 校时、格式转换、修复乱码、提取字幕。无需登录，文件不上传。 |
+| [GetYouTubeTranscript](https://getyoutubetranscript.com) | 网页 / YouTube | 提取已有字幕，导出需登录。无字幕时可登录用 AI 转写，3 积分/分钟。 |
+| [Knovum](https://github.com/madebyzan/knovum) | macOS 14+、Windows 10 2004+ | 本地转写、区分说话人和烧录字幕。首次需下载模型；安装包未公证或签名。 |
+
+## 在线下载服务
+
+| 工具 | 类型 / 平台 | 用途与限制 |
+| --- | --- | --- |
+| [PullVid](https://pullvid.com) | 网页 / YouTube、TikTok 等 | 公开链接下载和格式转换。免注册最高 1080p（视来源），有日限额；2K/4K 需 Premium。 |
+| [curl-x](https://www.curl-x.com) | 网页 / 命令行 | 可用网页或 `curl` 处理 X、Instagram、TikTok、Facebook 等链接。 |
+| [VideoSaver](https://www.free-videodownload.com) | 网页 / TikTok、Instagram 等 | 支持公开链接，按平台提供下载入口。 |
+| [SaveReelsApp](https://savereelsapp.com/) | 网页 / Instagram | 下载公开 Reels 和视频帖（MP4）。免登录，可安装为 PWA。 |
+| [Stories Download](https://storiesdownload.com/) | 网页 / Instagram | 查公开 Stories 和 Highlights。与头像共用每天 20 次成功查询；不限量 US$4/月，需注册。 |
+
+## Telegram 机器人
+
+| 工具 | 类型 / 平台 | 用途与限制 |
+| --- | --- | --- |
+| [Cyber Collector](https://t.me/cybercollectorbot) | Telegram / 多平台 | 把媒体链接发给机器人获取视频。[官网](https://cybercollector.hitkey.io) |
+
+## 停止维护与待核实条目
+
+| 工具 | 类型 / 平台 | 用途与限制 |
+| --- | --- | --- |
+| [downkyi](https://github.com/leiurayer/downkyi) | 停止维护 | 官方已宣布停止维护并永久关停。 |
+| [HellDownloader](https://github.com/ArkadyYum/HellDownloader) | 待核实 | 仓库内容与可用性待核实。 |
+
+## 使用说明
+
+<details>
+<summary>查看部分工具的详细限制、依赖和安装说明</summary>
+
 - **[Douzy](https://github.com/0X-42/douzy/releases)**：抖音、TikTok、YouTube、Telegram、X。Windows / macOS 桌面应用（闭源），安装包未签名、未经苹果公证。
   - **免费与付费：** 标准版免费，单个作品、视频、帖子或消息的链接可直接下载保存，同一时间一个任务；主页、合集、频道、播放列表等批量下载，以及多链接队列、订阅自动检查，需要用购买的激活码开启内测版。
   - **依赖与登录：** 抖音、TikTok、YouTube 需在应用内启用 yt-dlp 插件；Telegram、X 需登录自己的账号，Telegram 还需自备 api_id 和 api_hash。
 
-## 媒体辅助工具
-
-- **[video-analyse](https://github.com/ta867070117/video-analyse)**
-- **[small-video-record](https://github.com/mabeijianxi/small-video-record)**
-- **[bagaoji](https://github.com/hope0719/bagaoji)**
-- **[SubtitleMedic](https://www.subtitlemedic.com/)**  
-  SRT、VTT、ASS、SUB、TTML 等字幕格式  
-  在浏览器内调整时间轴、转换格式、修复乱码，并从 MKV/MP4/WebM 提取字幕，文件不上传，无需登录。
 - **[GetYouTubeTranscript](https://getyoutubetranscript.com)**  
   YouTube  
   已有字幕：提取视频已有字幕语言的文字稿，可翻译成其他语言。不登录可以查看、复制字幕（每天有次数限制）；下载 TXT、SRT 或 VTT 需要登录账号。  
   没有字幕：登录后可用 AI 从音频生成原语种文字稿，每分钟视频消耗 3 积分；AI 文字稿不支持翻译。
+
 - **[Knovum](https://github.com/madebyzan/knovum)**：macOS 14+（Apple Silicon / Intel）、Windows 10 2004+（x64），MIT 开源，[官方 Releases](https://github.com/madebyzan/knovum/releases)。桌面应用，把本机录音和视频转成带说话人分离的文字稿（Whisper），再在时间轴上编辑并烧录字幕到新视频，配音在工作台里单独生成。
   - 首次使用本地功能需联网下载模型，下载完成后本地转写、说话人识别、字幕烧录可离线使用、无需账号。
   - macOS 安装包未做 Apple 公证，Windows 安装包无 Authenticode 签名。
   - 可选云端功能需自行配置服务商，仅把该任务所需上下文发送给所选服务商。
 
-## 在线下载服务
-
-- **[PullVid](https://pullvid.com)**  
-  YouTube、TikTok、Instagram、X、Facebook 等  
-  公开链接在线下载与格式转换。免注册免费档最高 1080p（视来源而定），有每日用量上限。2K / 4K 需 Premium。
-- **[curl-x](https://www.curl-x.com)**  
-  X、Instagram、TikTok、Facebook 等  
-  支持网页入口和终端 `curl`。
-- **[VideoSaver](https://www.free-videodownload.com)**  
-  TikTok、Instagram、X、Facebook 等  
-  通过公开链接下载，提供按平台划分的入口。
-- **[SaveReelsApp](https://savereelsapp.com/)**  
-  Instagram  
-  通过公开链接下载 Reels 与视频帖（MP4），无需登录，可安装为 PWA。
 - **[Stories Download](https://storiesdownload.com/)**  
   Instagram  
   支持部分公开 Instagram Story 和 Highlights，无需 Instagram 登录。Story、Highlights 与头像共用每日 20 次免费成功查询额度。不限量查询需 US$4/月，并需注册 Stories Download 账号。不支持私密、密友或过期内容。
 
-## Telegram 机器人
+- **[SubtitleMedic](https://www.subtitlemedic.com/)**  
+  SRT、VTT、ASS、SUB、TTML 等字幕格式  
+  在浏览器内调整时间轴、转换格式、修复乱码，并从 MKV/MP4/WebM 提取字幕，文件不上传，无需登录。
 
-- **[Cyber Collector](https://t.me/cybercollectorbot)**  
-  YouTube、Instagram、TikTok、X、Facebook 等  
-  发送媒体链接获取视频。[官网](https://cybercollector.hitkey.io)
-
-## 停止维护与待核实条目
-
-- **[downkyi](https://github.com/leiurayer/downkyi)**：官方已宣布停止维护并永久关停。
-- **[HellDownloader](https://github.com/ArkadyYum/HellDownloader)**：仓库内容与可用性待核实。
-
-## 使用说明
+</details>
 
 1. 按用途选择工具，打开其官方仓库或网站。
 2. 确认操作系统、目标平台、依赖和登录要求，再按官方文档安装或使用。
@@ -90,7 +107,7 @@
 提交条目时请：
 
 - 优先提供官方仓库或官网，避免使用来源不明的下载链接。
-- 放入对应分类。每项用一个列表条目，写清名称、官方链接和用途。不要求封面或 Star 徽章。
+- 放入对应分类。每个工具占表格一行，注明官方链接、类型或平台及关键限制。不添加封面或单项 Star 徽章。
 - 核实支持平台、必要依赖及收费限制，避免使用未经证实的宣传性描述。
 - 更新已有条目前先检查是否重复；发现停止维护或不可用的项目时注明依据。
 
