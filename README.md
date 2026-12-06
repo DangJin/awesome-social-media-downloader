@@ -17,36 +17,36 @@
 
 ## 下载工具
 
-Star 数来自 GitHub，定期更新；点击可查看仓库的 Star 页面。`—` 表示没有对应的公开 GitHub 计数，不代表 0。
+Stars 为 2026-12-06 查阅的 GitHub 数字快照；点数字看最新计数。— 表示没有对应的公开计数。
 
-| 工具 | GitHub Stars | 类型 / 平台 | 用途与限制 |
+| 工具 | Stars | 类型 / 平台 | 用途与限制 |
 | --- | ---: | --- | --- |
-| [lux](https://github.com/iawia002/lux) | [![lux GitHub Stars](https://img.shields.io/github/stars/iawia002/lux?style=flat-square&label=&color=586069)](https://github.com/iawia002/lux/stargazers) | 命令行 / Go 库 | 解析并下载多平台视频。 |
-| [gopeed](https://github.com/GopeedLab/gopeed) | [![gopeed GitHub Stars](https://img.shields.io/github/stars/GopeedLab/gopeed?style=flat-square&label=&color=586069)](https://github.com/GopeedLab/gopeed/stargazers) | 跨平台下载器 | 支持 HTTP、BT、磁力链接、HLS 等协议。 |
-| [N_m3u8DL-CLI](https://github.com/nilaoda/N_m3u8DL-CLI) | [![N_m3u8DL-CLI GitHub Stars](https://img.shields.io/github/stars/nilaoda/N_m3u8DL-CLI?style=flat-square&label=&color=586069)](https://github.com/nilaoda/N_m3u8DL-CLI/stargazers) | 命令行 | 下载 M3U8/HLS 和 DASH 流，支持多线程。 |
-| [cobalt](https://github.com/imputnet/cobalt) | [![cobalt GitHub Stars](https://img.shields.io/github/stars/imputnet/cobalt?style=flat-square&label=&color=586069)](https://github.com/imputnet/cobalt/stargazers) | 网页 / 可自托管 | 通过链接保存公开音视频。 |
-| [Bili23-Downloader](https://github.com/ScottSloan/Bili23-Downloader) | [![Bili23-Downloader GitHub Stars](https://img.shields.io/github/stars/ScottSloan/Bili23-Downloader?style=flat-square&label=&color=586069)](https://github.com/ScottSloan/Bili23-Downloader/stargazers) | 桌面 / Bilibili | 下载视频，可分离音视频、获取弹幕及元数据。 |
-| [YoutubeDownloader](https://github.com/Tyrrrz/YoutubeDownloader) | [![YoutubeDownloader GitHub Stars](https://img.shields.io/github/stars/Tyrrrz/YoutubeDownloader?style=flat-square&label=&color=586069)](https://github.com/Tyrrrz/YoutubeDownloader/stargazers) | 桌面 / YouTube | 下载单个视频和播放列表。 |
-| [wechatVideoDownload](https://github.com/qiye45/wechatVideoDownload) | [![wechatVideoDownload GitHub Stars](https://img.shields.io/github/stars/qiye45/wechatVideoDownload?style=flat-square&label=&color=586069)](https://github.com/qiye45/wechatVideoDownload/stargazers) | 微信视频号 | 下载视频、图片及直播回放，支持直播。 |
-| [Arroxy](https://github.com/antonio-orionus/Arroxy) | [![Arroxy GitHub Stars](https://img.shields.io/github/stars/Arroxy/Arroxy?style=flat-square&label=&color=586069)](https://github.com/Arroxy/Arroxy/stargazers) | Windows、macOS、Linux | 下载 YouTube 等平台的视频、播放列表和字幕。 |
-| [PowerToysRun-VideoDownloader](https://github.com/ruslanlap/PowerToysRun-VideoDownloader) | [![PowerToysRun-VideoDownloader GitHub Stars](https://img.shields.io/github/stars/ruslanlap/PowerToysRun-VideoDownloader?style=flat-square&label=&color=586069)](https://github.com/ruslanlap/PowerToysRun-VideoDownloader/stargazers) | Windows / PowerToys Run | 从 PowerToys Run 下载视频，主要面向 YouTube。 |
-| [Prism](https://github.com/FortoGraphy/prism-download-manager) | [![Prism GitHub Stars](https://img.shields.io/github/stars/FortoGraphy/prism-download-manager?style=flat-square&label=&color=586069)](https://github.com/FortoGraphy/prism-download-manager/stargazers) | Windows、macOS、Linux | 免费开源下载管理器，支持浏览器集成、视频和 MP3 下载。 |
-| [Douzy](https://github.com/0X-42/douzy/releases) | [![Douzy GitHub Stars](https://img.shields.io/github/stars/0X-42/douzy?style=flat-square&label=&color=586069)](https://github.com/0X-42/douzy/stargazers) | Windows、macOS | 支持抖音、TikTok、YouTube、Telegram、X。单链接免费，批量和队列需付费；安装包未签名。 |
+| [lux](https://github.com/iawia002/lux) | [31.9k](https://github.com/iawia002/lux/stargazers) | 命令行 / Go 库 | 解析并下载多平台视频。 |
+| [gopeed](https://github.com/GopeedLab/gopeed) | [28.9k](https://github.com/GopeedLab/gopeed/stargazers) | 跨平台下载器 | 支持 HTTP、BT、磁力链接、HLS 等协议。 |
+| [N_m3u8DL-CLI](https://github.com/nilaoda/N_m3u8DL-CLI) | [16.2k](https://github.com/nilaoda/N_m3u8DL-CLI/stargazers) | 命令行 | 下载 M3U8/HLS 和 DASH 流，支持多线程。 |
+| [cobalt](https://github.com/imputnet/cobalt) | [47.8k](https://github.com/imputnet/cobalt/stargazers) | 网页 / 可自托管 | 通过链接保存公开音视频。 |
+| [Bili23-Downloader](https://github.com/ScottSloan/Bili23-Downloader) | [9.6k](https://github.com/ScottSloan/Bili23-Downloader/stargazers) | 桌面 / Bilibili | 下载视频，可分离音视频、获取弹幕及元数据。 |
+| [YoutubeDownloader](https://github.com/Tyrrrz/YoutubeDownloader) | [16.9k](https://github.com/Tyrrrz/YoutubeDownloader/stargazers) | 桌面 / YouTube | 下载单个视频和播放列表。 |
+| [wechatVideoDownload](https://github.com/qiye45/wechatVideoDownload) | [6.2k](https://github.com/qiye45/wechatVideoDownload/stargazers) | 微信视频号 | 下载视频、图片及直播回放，支持直播。 |
+| [Arroxy](https://github.com/antonio-orionus/Arroxy) | [917](https://github.com/Arroxy/Arroxy/stargazers) | Windows、macOS、Linux | 下载 YouTube 等平台的视频、播放列表和字幕。 |
+| [PowerToysRun-VideoDownloader](https://github.com/ruslanlap/PowerToysRun-VideoDownloader) | [84](https://github.com/ruslanlap/PowerToysRun-VideoDownloader/stargazers) | Windows / PowerToys Run | 从 PowerToys Run 下载视频，主要面向 YouTube。 |
+| [Prism](https://github.com/FortoGraphy/prism-download-manager) | [3.6k](https://github.com/FortoGraphy/prism-download-manager/stargazers) | Windows、macOS、Linux | 免费开源下载管理器，支持浏览器集成、视频和 MP3 下载。 |
+| [Douzy](https://github.com/0X-42/douzy/releases) | [16](https://github.com/0X-42/douzy/stargazers) | Windows、macOS | 支持抖音、TikTok、YouTube、Telegram、X。单链接免费，批量和队列需付费；安装包未签名。 |
 
 ## 媒体辅助工具
 
-| 工具 | GitHub Stars | 类型 / 平台 | 用途与限制 |
+| 工具 | Stars | 类型 / 平台 | 用途与限制 |
 | --- | ---: | --- | --- |
-| [video-analyse](https://github.com/ta867070117/video-analyse) | [![video-analyse GitHub Stars](https://img.shields.io/github/stars/ta867070117/video-analyse?style=flat-square&label=&color=586069)](https://github.com/ta867070117/video-analyse/stargazers) | 多平台短视频解析 API | 项目文档列出抖音、快手、小红书等来源。 |
-| [small-video-record](https://github.com/mabeijianxi/small-video-record) | [![small-video-record GitHub Stars](https://img.shields.io/github/stars/mabeijianxi/small-video-record?style=flat-square&label=&color=586069)](https://github.com/mabeijianxi/small-video-record/stargazers) | Android / FFmpeg | 短视频录制与压缩的开发库。 |
-| [bagaoji](https://github.com/hope0719/bagaoji) | [![bagaoji GitHub Stars](https://img.shields.io/github/stars/hope0719/bagaoji?style=flat-square&label=&color=586069)](https://github.com/hope0719/bagaoji/stargazers) | 命令行 / 多平台 | 从视频链接获取文案或原片；无需 API Key。 |
+| [video-analyse](https://github.com/ta867070117/video-analyse) | [665](https://github.com/ta867070117/video-analyse/stargazers) | 多平台短视频解析 API | 项目文档列出抖音、快手、小红书等来源。 |
+| [small-video-record](https://github.com/mabeijianxi/small-video-record) | [3.5k](https://github.com/mabeijianxi/small-video-record/stargazers) | Android / FFmpeg | 短视频录制与压缩的开发库。 |
+| [bagaoji](https://github.com/hope0719/bagaoji) | [1](https://github.com/hope0719/bagaoji/stargazers) | 命令行 / 多平台 | 从视频链接获取文案或原片；无需 API Key。 |
 | [SubtitleMedic](https://www.subtitlemedic.com/) | — | 网页 / SRT、VTT 等 | 校时、格式转换、修复乱码、提取字幕。无需登录，文件不上传。 |
 | [GetYouTubeTranscript](https://getyoutubetranscript.com) | — | 网页 / YouTube | 提取已有字幕，导出需登录。无字幕时可登录用 AI 转写，3 积分/分钟。 |
-| [Knovum](https://github.com/madebyzan/knovum) | [![Knovum GitHub Stars](https://img.shields.io/github/stars/madebyzan/knovum?style=flat-square&label=&color=586069)](https://github.com/madebyzan/knovum/stargazers) | macOS 14+、Windows 10 2004+ | 本地转写、区分说话人和烧录字幕。首次需下载模型；安装包未公证或签名。 |
+| [Knovum](https://github.com/madebyzan/knovum) | [101](https://github.com/madebyzan/knovum/stargazers) | macOS 14+、Windows 10 2004+ | 本地转写、区分说话人和烧录字幕。首次需下载模型；安装包未公证或签名。 |
 
 ## 在线下载服务
 
-| 工具 | GitHub Stars | 类型 / 平台 | 用途与限制 |
+| 工具 | Stars | 类型 / 平台 | 用途与限制 |
 | --- | ---: | --- | --- |
 | [PullVid](https://pullvid.com) | — | 网页 / YouTube、TikTok 等 | 公开链接下载和格式转换。免注册最高 1080p（视来源），有日限额；2K/4K 需 Premium。 |
 | [curl-x](https://www.curl-x.com) | — | 网页 / 命令行 | 可用网页或 `curl` 处理 X、Instagram、TikTok、Facebook 等链接。 |
@@ -56,16 +56,16 @@ Star 数来自 GitHub，定期更新；点击可查看仓库的 Star 页面。`�
 
 ## Telegram 机器人
 
-| 工具 | GitHub Stars | 类型 / 平台 | 用途与限制 |
+| 工具 | Stars | 类型 / 平台 | 用途与限制 |
 | --- | ---: | --- | --- |
 | [Cyber Collector](https://t.me/cybercollectorbot) | — | Telegram / 多平台 | 把媒体链接发给机器人获取视频。[官网](https://cybercollector.hitkey.io) |
 
 ## 停止维护与待核实条目
 
-| 工具 | GitHub Stars | 类型 / 平台 | 用途与限制 |
+| 工具 | Stars | 类型 / 平台 | 用途与限制 |
 | --- | ---: | --- | --- |
-| [downkyi](https://github.com/leiurayer/downkyi) | [![downkyi GitHub Stars](https://img.shields.io/github/stars/leiurayer/downkyi?style=flat-square&label=&color=586069)](https://github.com/leiurayer/downkyi/stargazers) | 停止维护 | 官方已宣布停止维护并永久关停。 |
-| [HellDownloader](https://github.com/ArkadyYum/HellDownloader) | [![HellDownloader GitHub Stars](https://img.shields.io/github/stars/ArkadyYum/HellDownloader?style=flat-square&label=&color=586069)](https://github.com/ArkadyYum/HellDownloader/stargazers) | 待核实 | 仓库内容与可用性待核实。 |
+| [downkyi](https://github.com/leiurayer/downkyi) | [24.3k](https://github.com/leiurayer/downkyi/stargazers) | 停止维护 | 官方已宣布停止维护并永久关停。 |
+| [HellDownloader](https://github.com/ArkadyYum/HellDownloader) | [16](https://github.com/ArkadyYum/HellDownloader/stargazers) | 待核实 | 仓库内容与可用性待核实。 |
 
 ## 使用说明
 
