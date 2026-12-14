@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="ClipVault cover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <circle cx="1080" cy="110" r="180" fill="#ffffff" opacity="0.12"/>
+  <circle cx="160" cy="560" r="220" fill="#ffffff" opacity="0.10"/>
+  <rect x="96" y="96" width="1088" height="448" rx="36" fill="#ffffff" opacity="0.10"/>
+  <text x="140" y="250" font-family="Inter, Arial, sans-serif" font-size="92" font-weight="800" fill="#ffffff">ClipVault</text>
+  <text x="144" y="330" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="600" fill="#e5e7eb">Online clip saver</text>
+  <text x="144" y="402" font-family="Inter, Arial, sans-serif" font-size="34" fill="#d1d5db">31 platforms, no app or sign-up</text>
+  <text x="144" y="478" font-family="Inter, Arial, sans-serif" font-size="30" fill="#f9fafb">clipvaultsave.com</text>
+</svg>
