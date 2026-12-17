@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+  <title id="title">Magic Hour Auto Subtitle Generator</title>
+  <desc id="desc">Browser-based AI auto subtitle generator supporting 50+ languages</desc>
+  <rect width="1280" height="640" fill="#ffffff"/>
+  <rect x="1" y="1" width="1278" height="638" rx="24" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+  <g transform="translate(56 56)">
+    <rect width="112" height="112" rx="20" fill="#18181b"/>
+    <rect x="20" y="34" width="72" height="10" rx="5" fill="#f4f4f5"/>
+    <rect x="20" y="54" width="54" height="10" rx="5" fill="#a855f7"/>
+    <rect x="20" y="74" width="64" height="10" rx="5" fill="#f4f4f5"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="56" y="262" fill="#141414" font-size="60" font-weight="700">Magic Hour Auto Subtitle</text>
+    <text x="58" y="328" fill="#7c3aed" font-size="34" font-weight="600">Browser-based AI caption &amp; subtitle generator</text>
+    <text x="58" y="396" fill="#4a4a45" font-size="30">Auto-generate burned-in captions in 50+ languages (Whisper Large V3 Turbo)</text>
+    <path d="M58 477h1164" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="58" y="548" fill="#6b6b64" font-size="28">magichour.ai/products/auto-subtitle-generator</text>
+    <path d="M1168 524h32v32m-32 0 32-32" fill="none" stroke="#7c3aed" stroke-width="4"/>
+  </g>
+</svg>
