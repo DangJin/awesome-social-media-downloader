@@ -57,6 +57,7 @@ A curated list of social media downloaders and related media tools.
 | :---: | :---: |
 | [![VideoSaver 封面](assets/covers/videosaver.svg)](https://www.free-videodownload.com)<br>**[VideoSaver](https://www.free-videodownload.com)**<br>TikTok、Instagram、X、Facebook 等<br>通过公开链接下载，提供按平台划分的入口。 | [![SaveReelsApp 封面](assets/covers/savereelsapp.svg)](https://savereelsapp.com/)<br>**[SaveReelsApp](https://savereelsapp.com/)**<br>Instagram<br>通过公开链接下载 Reels 与视频帖（MP4），无需登录，可安装为 PWA。 |
 | [![Stories Download 封面](assets/covers/stories-download.svg)](https://storiesdownload.com/)<br>**[Stories Download](https://storiesdownload.com/)**<br>Instagram<br>支持部分公开 Instagram Story 和 Highlights，无需 Instagram 登录。Story、Highlights 与头像共用每日 20 次免费成功查询额度。不限量查询需 US$4/月，并需注册 Stories Download 账号。不支持私密、密友或过期内容。 | |
+| [![ReelSaved 封面](assets/covers/reelsaved.svg)](https://reelsaved.com/)<br>**[ReelSaved](https://reelsaved.com/)**<br>Facebook、Instagram、TikTok<br>通过公开链接下载视频和 Reels（MP4），免费，无需登录、注册或安装。Facebook 视频可选 HD 或 SD（视来源而定）。不支持私密视频和 Stories。 | |
 
 ## Telegram 机器人
 
