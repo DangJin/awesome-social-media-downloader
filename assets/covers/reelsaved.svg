@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+  <title id="title">ReelSaved</title>
+  <desc id="desc">Facebook, Instagram and TikTok video downloader — Save public videos and reels as MP4</desc>
+  <rect width="1280" height="640" fill="#ffffff"/>
+  <rect x="1" y="1" width="1278" height="638" rx="24" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="56" y="56" width="112" height="112" rx="28" fill="#1447e6"/>
+  <path transform="translate(82.4 76.8) scale(3.2)" fill="#ffffff" fill-rule="evenodd" d="M9.25 0L14 0A4.5 4.5 0 0 1 18.5 4.5L18.5 19.467A1.6 1.6 0 0 1 16.213 20.912L9.765 17.845A1.2 1.2 0 0 0 8.735 17.845L2.287 20.912A1.6 1.6 0 0 1 0 19.467L0 4.5A4.5 4.5 0 0 1 4.5 0Z M6.95 9.1L6.95 11.295A1.4 1.4 0 0 0 9.041 12.512L12.906 10.317A1.4 1.4 0 0 0 12.906 7.883L9.041 5.688A1.4 1.4 0 0 0 6.95 6.905Z"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="56" y="262" fill="#0f172a" font-size="72" font-weight="700">ReelSaved</text>
+    <text x="58" y="328" fill="#1447e6" font-size="34" font-weight="600">Facebook, Instagram and TikTok downloader</text>
+    <text x="58" y="396" fill="#475569" font-size="30">Save public videos and reels as MP4</text>
+    <path d="M58 477h1164" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="58" y="548" fill="#64748b" font-size="28">reelsaved.com</text>
+    <path d="M1168 524h32v32m-32 0 32-32" fill="none" stroke="#1447e6" stroke-width="4"/>
+  </g>
+</svg>
