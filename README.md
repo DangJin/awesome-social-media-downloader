@@ -60,7 +60,7 @@ A curated list of social media downloaders and related media tools.
 
 ## Telegram 机器人
 
-| [![Cyber Collector 封面](assets/covers/cyber-collector.svg)](https://t.me/cybercollectorbot)<br>**[Cyber Collector](https://t.me/cybercollectorbot)**<br>YouTube、Instagram、TikTok、X、Facebook 等<br>发送媒体链接获取视频。[官网](https://cybercollector.hitkey.io) | |
+| [![Cyber Collector 封面](assets/covers/cyber-collector.svg)](https://t.me/cybercollectorbot)<br>**[Cyber Collector](https://t.me/cybercollectorbot)**<br>YouTube、Instagram、TikTok、X、Facebook 等<br>发送媒体链接获取视频。[官网](https://cybercollector.hitkey.io) | [![GetVideo 封面](assets/covers/getvideo.svg)](https://t.me/vidhubx_bot?start=src_gh_dangjin)<br>**[GetVideo](https://t.me/vidhubx_bot?start=src_gh_dangjin)**<br>YouTube、TikTok、Instagram、X、VK 等<br>发送链接获取视频，或只取音频。免费，无需注册；支持群组和 inline 模式。 |
 | :---: | :---: |
 
 ## 停止维护与待核实条目
