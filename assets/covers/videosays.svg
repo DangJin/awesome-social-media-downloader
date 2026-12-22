@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+  <title id="title">VideoSays</title>
+  <desc id="desc">Paste public short-video links from Douyin, TikTok, Bilibili and more — get transcripts, subtitles and SRT</desc>
+  <rect width="1280" height="640" fill="#ffffff"/>
+  <rect x="1" y="1" width="1278" height="638" rx="24" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="56" y="56" width="112" height="112" rx="28" fill="#167a66"/>
+  <g fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M88 96l24 16-24 16z"/>
+    <path d="M124 100h20M124 112h28M124 124h20"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="56" y="262" fill="#0f172a" font-size="72" font-weight="700">VideoSays</text>
+    <text x="58" y="328" fill="#167a66" font-size="34" font-weight="600">Video link to transcript, subtitles &amp; SRT</text>
+    <text x="58" y="396" fill="#475569" font-size="30">Douyin · TikTok · Bilibili · WeChat Channels · YouTube</text>
+    <path d="M58 477h1164" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="58" y="548" fill="#64748b" font-size="28">videosays.cn · up to 100 links per batch</text>
+    <path d="M1168 524h32v32m-32 0 32-32" fill="none" stroke="#167a66" stroke-width="4"/>
+  </g>
+</svg>
