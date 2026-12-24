@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+  <title id="title">AllVid</title>
+  <desc id="desc">Online video downloader for YouTube, X, Instagram, and Facebook</desc>
+  <rect width="1280" height="640" fill="#ffffff"/>
+  <rect x="1" y="1" width="1278" height="638" rx="24" fill="none" stroke="#e5e7eb" stroke-width="2"/>
+  <rect x="56" y="56" width="112" height="112" rx="0" fill="#0B0B0B"/>
+  <g transform="translate(70, 70) scale(3.5)">
+    <path fill="#FFFFFF" fill-rule="evenodd" d="M12 1L24 22H20.75L16.25 14.125L12 21.5625L7.75 14.125L3.25 22H0ZM12 6.6875L14.625 11.28125L12 15.875L9.375 11.28125Z"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="56" y="262" fill="#111111" font-size="72" font-weight="700">AllVid</text>
+    <text x="58" y="328" fill="#111111" font-size="34" font-weight="600">Online video downloader</text>
+    <text x="58" y="396" fill="#52525b" font-size="30">YouTube, X, Instagram &amp; Facebook · Native H.264 &amp; M4A</text>
+    <path d="M58 477h1164" stroke="#e5e7eb" stroke-width="2"/>
+    <text x="58" y="548" fill="#71717a" font-size="28">allvid.online</text>
+    <path d="M1168 524h32v32m-32 0 32-32" fill="none" stroke="#111111" stroke-width="4"/>
+  </g>
+</svg>
