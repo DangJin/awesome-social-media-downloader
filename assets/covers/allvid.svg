@@ -3,9 +3,9 @@
   <desc id="desc">Online video downloader for YouTube, X, Instagram, and Facebook</desc>
   <rect width="1280" height="640" fill="#ffffff"/>
   <rect x="1" y="1" width="1278" height="638" rx="24" fill="none" stroke="#e5e7eb" stroke-width="2"/>
-  <rect x="56" y="56" width="112" height="112" rx="0" fill="#111111"/>
-  <g transform="translate(80, 84) scale(2.67)">
-    <path d="M10.4 1L2 22h3.4l2.1-5.4h9l2.1 5.4H22L13.6 1h-3.2zM8.7 13.6L12 5.2l3.3 8.4H8.7z" fill="#ffffff"/>
+  <rect x="56" y="56" width="112" height="112" rx="0" fill="#0B0B0B"/>
+  <g transform="translate(70, 70) scale(3.5)">
+    <path fill="#FFFFFF" fill-rule="evenodd" d="M12 1L24 22H20.75L16.25 14.125L12 21.5625L7.75 14.125L3.25 22H0ZM12 6.6875L14.625 11.28125L12 15.875L9.375 11.28125Z"/>
   </g>
   <g font-family="Arial, Helvetica, sans-serif">
     <text x="56" y="262" fill="#111111" font-size="72" font-weight="700">AllVid</text>
