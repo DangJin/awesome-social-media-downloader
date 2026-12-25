@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+  <title id="title">FeedSaver</title>
+  <desc id="desc">Desktop app for Windows 10 and 11 — Instagram &amp; TikTok</desc>
+  <rect width="1280" height="640" fill="#ffffff"/>
+  <rect x="1" y="1" width="1278" height="638" rx="24" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+  <g transform="translate(56 56) scale(1.75)">
+    <rect width="64" height="64" rx="16" fill="#ff8fb1"/>
+    <path d="M32 15v24M21 29l11 11 11-11M18 48h28" fill="none" stroke="#2a0c17" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="56" y="262" fill="#0f172a" font-size="72" font-weight="700">FeedSaver</text>
+    <text x="58" y="328" fill="#c2416b" font-size="34" font-weight="600">Desktop app for Windows 10 and 11</text>
+    <text x="58" y="396" fill="#475569" font-size="30">Instagram &amp; TikTok</text>
+    <path d="M58 477h1164" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="58" y="548" fill="#64748b" font-size="28">feedsaver.app</text>
+    <path d="M1168 524h32v32m-32 0 32-32" fill="none" stroke="#c2416b" stroke-width="4"/>
+  </g>
+</svg>
