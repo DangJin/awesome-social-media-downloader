@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" role="img" aria-label="TwitterGIF: MP4 or GIF">
+  <rect width="640" height="250" rx="18" fill="#11223d"/>
+  <rect x="52" y="68" width="116" height="114" rx="24" fill="#5eead4"/>
+  <path d="M97 98v54l43-27z" fill="#11223d"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="204" y="126" font-size="62" font-weight="700" fill="white">TwitterGIF</text>
+    <text x="208" y="173" font-size="27" fill="#99f6e4">X post &#8594; MP4 / GIF</text>
+  </g>
+</svg>
